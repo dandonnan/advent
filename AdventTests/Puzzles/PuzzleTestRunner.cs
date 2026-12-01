@@ -45,6 +45,14 @@ namespace AdventTests.Puzzles
         {
             return new List<PuzzleTestModel>
             {
+                // 2026
+
+                // Samples
+                CreateTestModel(1, 2026, "186276", "193050", true),
+
+                // Puzzles
+                CreateTestModel(1, 2026, "100387260", "259561484"),
+
                 // 2025
 
                 // Samples

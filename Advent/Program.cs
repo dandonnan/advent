@@ -6,7 +6,7 @@ const string solutionFormat = "The solution to the {0} puzzle is {1}.";
 
 int day = 1;
 
-int year = 2025;
+int year = 2026;
 
 IPuzzle puzzle = PuzzleFactory.GetPuzzle(day, year, out string file);
 
