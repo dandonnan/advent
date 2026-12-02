@@ -49,9 +49,11 @@ namespace AdventTests.Puzzles
 
                 // Samples
                 CreateTestModel(1, 2026, "186276", "193050", true),
+                CreateTestModel(2, 2026, "16", "", true),
 
                 // Puzzles
                 CreateTestModel(1, 2026, "100387260", "259561484"),
+                CreateTestModel(2, 2026, "3958", "6511"),
 
                 // 2025
 
